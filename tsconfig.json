@@ -11,11 +11,22 @@
     ],
     "target": "ESNext",
     "module": "ESNext",
+<<<<<<< HEAD
     "outDir": "dist",
     "baseUrl": "src",
     "paths": {
       "@/*": [
         "./*",
+=======
+    "rootDir": ".",
+    "outDir": "dist",
+    "paths": {
+      "@util/*": [
+        "./util/*"
+      ],
+      "@/*": [
+        "./src/*"
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
       ]
     },
     "moduleDetection": "auto",
@@ -27,6 +38,10 @@
     "checkJs": false,
     "sourceMap": true,
     "strict": true,
+<<<<<<< HEAD
+=======
+    "jsx": "react-jsx",
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noImplicitReturns": true,
@@ -36,8 +51,16 @@
   },
   "include": [
     "@types",
+<<<<<<< HEAD
     "src",
     "global.d.ts",
+=======
+    "初始模板",
+    "示例",
+    "src",
+    "util",
+    "*.d.ts",
+>>>>>>> a988a062b7e9a93a77c722da94943cbf298b438b
   ],
   "exclude": [
     "**/dist/**",
